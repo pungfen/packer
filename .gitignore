@@ -1,6 +1,6 @@
 .eslintcache
 
-__fixtures
+__*
 
 node_modules/
 dist/

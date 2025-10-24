@@ -1,3 +1,1 @@
-export interface Config {
-  vue?: boolean
-}
+export interface Config { vue?: boolean }
