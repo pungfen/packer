@@ -1,0 +1,16 @@
+{
+  "include": ["**/*.ts"],
+  "exclude": ["./fixtures/**/*.*","./_fixtures/**/*.*"],
+  "compilerOptions": {
+    "baseUrl": ".",
+    
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+
+    "target": "ESNext",
+
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  }
+}
